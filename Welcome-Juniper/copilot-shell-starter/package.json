@@ -6,6 +6,6 @@
     "start": "electron ."
   },
   "devDependencies": {
-    "electron": "^28.1.0"
+    "electron": "^39.2.4"
   }
 }
